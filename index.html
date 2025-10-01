@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mini To-Do App</title>
+  <body>
+
+  <h1>Submit a Message</h1>
+  <form id="messageForm">
+    <input type="text" name="message" id="messageInput" placeholder="Type message..." required>
+    <button type="submit">Send</button>
+  </form>
+
+  <h2>Messages:</h2>
+  <ul id="messages"></ul>
+
+    <h1>My To-Do List</h1>
+    <input id="todoInput" placeholder="Enter a task" />
+    <button onclick="addTodo()">Add</button>
+
+    <ul id="todoList"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
